@@ -36,4 +36,6 @@ This project is an ASP.NET Core Web API developed to manage employee records. It
 The API endpoints have been tested using:
 - Postman
 - Swagger UI
+## Swagger UI Screenshot
+![Swagger UI Screenshot](Screenshot%202026-12-08%20151103.png)
 
